@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projetos\\Template\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D7AE12A9-7A9A-4715-9EA5-D16B32D16CE8}|src\\Adapters\\Driving\\Template.Api\\Template.Api.csproj|c:\\projetos\\template\\src\\adapters\\driving\\template.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D7AE12A9-7A9A-4715-9EA5-D16B32D16CE8}|src\\Adapters\\Driving\\Template.Api\\Template.Api.csproj|solutionrelative:src\\adapters\\driving\\template.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7AE12A9-7A9A-4715-9EA5-D16B32D16CE8}|src\\Adapters\\Driving\\Template.Api\\Template.Api.csproj|c:\\projetos\\template\\src\\adapters\\driving\\template.api\\controllers\\medicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7AE12A9-7A9A-4715-9EA5-D16B32D16CE8}|src\\Adapters\\Driving\\Template.Api\\Template.Api.csproj|solutionrelative:src\\adapters\\driving\\template.api\\controllers\\medicocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA52AF9F-467A-4024-8FAE-E7CB27DDA888}|src\\Core\\Template.Domain\\Template.Domain.csproj|c:\\projetos\\template\\src\\core\\template.domain\\entities\\medico\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA52AF9F-467A-4024-8FAE-E7CB27DDA888}|src\\Core\\Template.Domain\\Template.Domain.csproj|solutionrelative:src\\core\\template.domain\\entities\\medico\\medico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA52AF9F-467A-4024-8FAE-E7CB27DDA888}|src\\Core\\Template.Domain\\Template.Domain.csproj|c:\\projetos\\template\\src\\core\\template.domain\\dtos\\medicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA52AF9F-467A-4024-8FAE-E7CB27DDA888}|src\\Core\\Template.Domain\\Template.Domain.csproj|solutionrelative:src\\core\\template.domain\\dtos\\medicodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D7AE12A9-7A9A-4715-9EA5-D16B32D16CE8}|src\\Adapters\\Driving\\Template.Api\\Template.Api.csproj|c:\\projetos\\template\\src\\adapters\\driving\\template.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D7AE12A9-7A9A-4715-9EA5-D16B32D16CE8}|src\\Adapters\\Driving\\Template.Api\\Template.Api.csproj|solutionrelative:src\\adapters\\driving\\template.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DA761CB-82D5-40CE-A229-FF7A7E7C43DE}|src\\Core\\Template.Application\\Template.Application.csproj|c:\\projetos\\template\\src\\core\\template.application\\applicationdependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4DA761CB-82D5-40CE-A229-FF7A7E7C43DE}|src\\Core\\Template.Application\\Template.Application.csproj|solutionrelative:src\\core\\template.application\\applicationdependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0195103D-7A64-460D-B8F8-9C27A1782585}|src\\Adapters\\Driven\\Databases\\Template.Database\\Template.Database.csproj|c:\\projetos\\template\\src\\adapters\\driven\\databases\\template.database\\databasedependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0195103D-7A64-460D-B8F8-9C27A1782585}|src\\Adapters\\Driven\\Databases\\Template.Database\\Template.Database.csproj|solutionrelative:src\\adapters\\driven\\databases\\template.database\\databasedependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MedicoDto.cs",
+              "DocumentMoniker": "C:\\Projetos\\Template\\src\\Core\\Template.Domain\\Dtos\\MedicoDto.cs",
+              "RelativeDocumentMoniker": "src\\Core\\Template.Domain\\Dtos\\MedicoDto.cs",
+              "ToolTip": "C:\\Projetos\\Template\\src\\Core\\Template.Domain\\Dtos\\MedicoDto.cs",
+              "RelativeToolTip": "src\\Core\\Template.Domain\\Dtos\\MedicoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T01:05:41.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Medico.cs",
+              "DocumentMoniker": "C:\\Projetos\\Template\\src\\Core\\Template.Domain\\Entities\\Medico\\Medico.cs",
+              "RelativeDocumentMoniker": "src\\Core\\Template.Domain\\Entities\\Medico\\Medico.cs",
+              "ToolTip": "C:\\Projetos\\Template\\src\\Core\\Template.Domain\\Entities\\Medico\\Medico.cs",
+              "RelativeToolTip": "src\\Core\\Template.Domain\\Entities\\Medico\\Medico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T01:04:52.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MedicoController.cs",
+              "DocumentMoniker": "C:\\Projetos\\Template\\src\\Adapters\\Driving\\Template.Api\\Controllers\\MedicoController.cs",
+              "RelativeDocumentMoniker": "src\\Adapters\\Driving\\Template.Api\\Controllers\\MedicoController.cs",
+              "ToolTip": "C:\\Projetos\\Template\\src\\Adapters\\Driving\\Template.Api\\Controllers\\MedicoController.cs",
+              "RelativeToolTip": "src\\Adapters\\Driving\\Template.Api\\Controllers\\MedicoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T01:04:44.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Projetos\\Template\\src\\Adapters\\Driving\\Template.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Adapters\\Driving\\Template.Api\\Program.cs",
+              "ToolTip": "C:\\Projetos\\Template\\src\\Adapters\\Driving\\Template.Api\\Program.cs",
+              "RelativeToolTip": "src\\Adapters\\Driving\\Template.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T22:45:26.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationDependency.cs",
+              "DocumentMoniker": "C:\\Projetos\\Template\\src\\Core\\Template.Application\\ApplicationDependency.cs",
+              "RelativeDocumentMoniker": "src\\Core\\Template.Application\\ApplicationDependency.cs",
+              "ToolTip": "C:\\Projetos\\Template\\src\\Core\\Template.Application\\ApplicationDependency.cs",
+              "RelativeToolTip": "src\\Core\\Template.Application\\ApplicationDependency.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T22:44:11.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseDependency.cs",
+              "DocumentMoniker": "C:\\Projetos\\Template\\src\\Adapters\\Driven\\Databases\\Template.Database\\DatabaseDependency.cs",
+              "RelativeDocumentMoniker": "src\\Adapters\\Driven\\Databases\\Template.Database\\DatabaseDependency.cs",
+              "ToolTip": "C:\\Projetos\\Template\\src\\Adapters\\Driven\\Databases\\Template.Database\\DatabaseDependency.cs",
+              "RelativeToolTip": "src\\Adapters\\Driven\\Databases\\Template.Database\\DatabaseDependency.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T21:37:03.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Projetos\\Template\\src\\Adapters\\Driving\\Template.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Adapters\\Driving\\Template.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Projetos\\Template\\src\\Adapters\\Driving\\Template.Api\\appsettings.Development.json*",
+              "RelativeToolTip": "src\\Adapters\\Driving\\Template.Api\\appsettings.Development.json*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-20T22:06:17.209Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

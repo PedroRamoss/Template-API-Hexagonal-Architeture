@@ -1,0 +1,40 @@
+# Build results
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+packages/
+.nuget/
+
+# Docker artifacts
+*.sql
+*.db
+*.bak
+
+# Environment files
+.env
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Others
+*.swp
+*.tmp
